@@ -1,0 +1,2 @@
+# PlagueMCresourcePack
+jfweafjwpahfpaw
